@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo SPR.png') }}" alt="Logo SPR" class="h-10 w-auto">

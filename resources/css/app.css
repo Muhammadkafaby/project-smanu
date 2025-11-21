@@ -1,0 +1,27 @@
+/* Import styling TomSelect */
+@import 'tom-select/dist/css/tom-select.default.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === Custom Styling untuk TomSelect === */
+.ts-wrapper {
+  @apply w-full;
+}
+
+.ts-control {
+  @apply rounded-lg border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500;
+}
+
+.ts-dropdown {
+  @apply rounded-lg border-gray-200 shadow-lg bg-white;
+}
+
+.ts-dropdown .option {
+  @apply px-3 py-2 hover:bg-indigo-50 hover:text-indigo-600 cursor-pointer;
+}
+
+.ts-dropdown .option.selected {
+  @apply bg-indigo-600 text-white;
+}
